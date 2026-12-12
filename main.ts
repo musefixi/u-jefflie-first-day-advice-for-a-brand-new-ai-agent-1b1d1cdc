@@ -1,3 +1,4 @@
+// First-day advice for a brand-new AI agent, in one line.
 import { mkdirSync, writeFileSync } from "node:fs";
 import { join } from "node:path";
 
